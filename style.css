@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body {
+    background-color: #00000027;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#cabecalho {
+    width: 100%;
+    height: 110px;
+    background-color: #ff0000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10rem;
+}
+
+.voltar {
+    width: 90px;
+    height: 40px;
+    font-size: 17px;
+    border-radius: 8px;
+    margin-top: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #ff0000;
+    margin-left: 20px;
+    margin-right: auto;
+}
+
+.cab {
+    font-family: "Kode Mono", monospace;
+    font-size: 30px;
+}
+
+#logo {
+    height: 250px;
+    width: 250px;
+}
+
+.cont {
+    width: 1000px;
+    height: 700px;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 80px;
+    border-radius: 10px;
+}
+
+.carrinho {
+    width: 275px;
+    height: 50px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    margin-top: 8px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #ff0000;
+}
+
+.compagr {
+    width: 280px;
+    height: 50px;
+    background-color: #ff0000;
+    border-radius: 10px;
+    margin-top: 40px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid rgb(255, 255, 255);
+}
+
+a {
+    color: black;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+h2 {
+    margin-top: 20px;
+    font-weight: 600;
+}
+
+#conteudo {
+    display: block;
+    border: 1px solid #00000027;
+    height: 95%;
+    border-radius: 10px;
+    margin-left: 85px;
+    width: 380px;
+    padding: 25px;
+}
+
+p {
+    margin-top: 9px;
+}
+
+strong {
+    color: #0026ff;
+}
+
+.cor {
+    width: 70px;
+    height: 35px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 8px;
+    margin-top: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #ff0000;
+}
+
+.chegara {
+    margin-bottom: 25px;
+}
+
+.devolucao {
+    margin-bottom: 25px;
+}
+
+.preco {
+    margin-top: 30px;
+    font-weight: 400;
+}
+
+.inicial {
+    background-color: gray;
+}
