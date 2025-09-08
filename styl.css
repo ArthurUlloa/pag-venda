@@ -6,7 +6,7 @@
 }
 
 body {
-    background-color: gray;
+    background-color: rgb(255, 255, 255);
     display: block;
     justify-content: center;
     align-items: center;
@@ -50,14 +50,14 @@ body {
 }
 
 img {
-    width: 300px;
+    width: 550px;
     height: auto;
     float: right;
     margin-right: 20px;
 }
 
 #conteudo {
-    background-color: gray;
+    background-color: rgb(255, 255, 255);
     width: 100%;
     height: 100%;
     display: block;
@@ -67,7 +67,7 @@ img {
 .cor {
     width: 100px;
     height: 40px;
-    background-color: gray;
+    background-color: rgb(255, 255, 255);
     border-radius: 8px;
     margin-top: 8px;
     display: flex;
